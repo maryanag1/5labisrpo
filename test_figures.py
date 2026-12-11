@@ -9,51 +9,50 @@ import triangle
 
 class CircleTests(unittest.TestCase):
     def test_area_radius_0(self):
-        self.assertAlmostEqual(circle.area(0), 0)
+        self.assertAlmostEqual(circle.area(0), 0.0000000000)
 
     def test_area_radius_1(self):
-        self.assertAlmostEqual(circle.area(1), math.pi)
+        self.assertAlmostEqual(circle.area(1), 3.1415926536)
 
     def test_area_radius_2(self):
-        self.assertAlmostEqual(circle.area(2), 4 * math.pi)
+        self.assertAlmostEqual(circle.area(2), 12.5663706144)
 
     def test_area_radius_3(self):
-        self.assertAlmostEqual(circle.area(3), 9 * math.pi)
+        self.assertAlmostEqual(circle.area(3), 28.2743338823)
 
     def test_area_radius_5(self):
-        self.assertAlmostEqual(circle.area(5), 25 * math.pi)
+        self.assertAlmostEqual(circle.area(5), 78.5398163397)
 
     def test_area_fractional_radius(self):
-        self.assertAlmostEqual(circle.area(0.5), 0.25 * math.pi)
+        self.assertAlmostEqual(circle.area(0.5), 0.7853981634)
 
     def test_area_negative_radius(self):
-        self.assertAlmostEqual(circle.area(-2), 4 * math.pi)
+        self.assertAlmostEqual(circle.area(-2), 12.5663706144)
 
     def test_perimeter_radius_0(self):
-        self.assertAlmostEqual(circle.perimeter(0), 0)
+        self.assertAlmostEqual(circle.perimeter(0), 0.0000000000)
 
     def test_perimeter_radius_1(self):
-        self.assertAlmostEqual(circle.perimeter(1), 2 * math.pi)
+        self.assertAlmostEqual(circle.perimeter(1), 6.2831853072)
 
     def test_perimeter_radius_2(self):
-        self.assertAlmostEqual(circle.perimeter(2), 4 * math.pi)
+        self.assertAlmostEqual(circle.perimeter(2), 12.5663706144)
 
     def test_perimeter_radius_3(self):
-        self.assertAlmostEqual(circle.perimeter(3), 6 * math.pi)
+        self.assertAlmostEqual(circle.perimeter(3), 18.8495559215)
 
     def test_perimeter_radius_5(self):
-        self.assertAlmostEqual(circle.perimeter(5), 10 * math.pi)
+        self.assertAlmostEqual(circle.perimeter(5), 31.4159265359)
 
     def test_perimeter_fractional_radius(self):
-        self.assertAlmostEqual(circle.perimeter(0.5), math.pi)
+        self.assertAlmostEqual(circle.perimeter(0.5), 3.1415926536)
 
     def test_perimeter_negative_radius_formula(self):
-        self.assertAlmostEqual(circle.perimeter(-2), -4 * math.pi)
+        self.assertAlmostEqual(circle.perimeter(-2), -12.5663706144)
 
     def test_area_and_perimeter_radius_10(self):
-        self.assertAlmostEqual(circle.area(10), 100 * math.pi)
-        self.assertAlmostEqual(circle.perimeter(10), 20 * math.pi)
-
+        self.assertAlmostEqual(circle.area(10), 314.1592653590)
+        self.assertAlmostEqual(circle.perimeter(10), 62.8318530718)
 
 class RectangleTests(unittest.TestCase):
     def test_area_2_3(self):
